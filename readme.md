@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Yugesh Upadhyaya Luitel</h1>
 <h3 align="center">a passionate machine learning and backend developer</h3>
 
-- 🧑🏼‍🎓 i'm an undergraduate student at Kathmandu University, currently pursuing Bachelors of Science in Computer Science. 🧑🏼‍🎓
+- 🧑🏼‍🎓 i'm a Computer Science graduate, working as a Python and Machine Learning developer. 🧑🏼‍🎓
 - 🤖 i've practical experiences across a diverse range of projects, with a particular focus on machine learning, web programming, and mobile application development. 🤖
 - 🧮 my true passion lies in the intersection of mathematics and technology, and i believe that is where endless opportunities for exploration and creativity lies. 🧮
 
