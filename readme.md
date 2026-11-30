@@ -3,7 +3,7 @@
 
 - 🧑🏼‍🎓 i'm an Erasmus Mundus Scholar, currently doing my Master's of Science in Computer Engineering at Åbo Akademi University, Finland. EMJM Engineering of Data-intensive Intelligent Software Systems (EDISS).🧑🏼‍🎓
 - 🤖 i've practical experiences across a diverse range of projects, with a particular focus on machine learning, web programming, and mobile application development. 🤖
-- 🧮 my true passion lies in the intersection of mathematics and technology, and i believe that is where endless opportunities for exploration and creativity lies. 🧮
+- 🧮 my true passion lies in application of machine learning across domains, particularly medicine and biology, and i believe that is where endless opportunities for exploration and creativity lies. 🧮
 
 📫 reach me at **yugesh.uluitel@gmail.com**
 
