@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Yugesh Upadhyaya Luitel</h1>
 <h3 align="center">a passionate machine learning and backend developer</h3>
 
-- 🧑🏼‍🎓 i'm a Computer Science graduate, working as a Python and Machine Learning developer. 🧑🏼‍🎓
+- 🧑🏼‍🎓 i'm an Erasmus Mundus Scholar, currently doing my Master's of Science in Computer Engineering at Åbo Akademi University, Finland. EMJM Engineering of Data-intensive Intelligent Software Systems (EDISS).🧑🏼‍🎓
 - 🤖 i've practical experiences across a diverse range of projects, with a particular focus on machine learning, web programming, and mobile application development. 🤖
 - 🧮 my true passion lies in the intersection of mathematics and technology, and i believe that is where endless opportunities for exploration and creativity lies. 🧮
 
-📫 reach me at **yugu.upadhyaya@gmail.com**
+📫 reach me at **yugesh.uluitel@gmail.com**
 
 <h3 align="left">technologies</h3>
 
